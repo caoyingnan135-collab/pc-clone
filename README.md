@@ -1,7 +1,18 @@
 # PC-Clone — 个人电脑识别 · 完整备份 · 新机快速还原
 
-> **这是安装下载版**：本仓库根目录即安装包，直接下载 `PCClone.exe` 双击使用，
+> **这是安装下载版**：直接下载 `PCClone.exe` 双击使用，
 > **不需要 Python、不需要安装、不需要源码**。
+
+## 一键下载（直接到桌面）
+
+**主程序（推荐）：**
+- https://github.com/caoyingnan135-collab/pc-clone/releases/latest/download/PCClone.exe
+- 浏览器打开 → 自动下载 → 下载完拖到桌面 → 双击即用
+
+**命令行版（可选）：**
+- https://github.com/caoyingnan135-collab/pc-clone/releases/latest/download/pcclone-cli.exe
+
+Release 页：https://github.com/caoyingnan135-collab/pc-clone/releases
 
 ## 下载与运行
 
@@ -9,7 +20,6 @@
 |---|---|
 | **PCClone.exe** | 主程序，**双击直接打开图形界面**（Windows 10/11 64 位） |
 | pcclone-cli.exe | 命令行版（进阶用户） |
-| 使用说明.txt | 快速上手说明 |
 
 1. 下载 `PCClone.exe`（或整个仓库 zip）
 2. 双击 `PCClone.exe` → 自动扫描你的电脑（只读，不上传）
@@ -30,7 +40,7 @@
 
 ```
 pcclone-cli.exe scan                    扫描
-pcclone-cli.exe backup -o D:\Backup     打包备份
+pcclone-cli.exe backup -o D:\Backup    打包备份
 pcclone-cli.exe restore 备份.zip        新电脑还原
 pcclone-cli.exe verify 备份.zip         校验备份包
 ```
